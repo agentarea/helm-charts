@@ -34,7 +34,60 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-07T21:58:51.16786059Z"
+    created: "2026-12-08T19:58:31.340198488Z"
+    dependencies:
+    - condition: redis.enabled
+      name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: 0.12.0
+    description: AgentArea Platform
+    digest: 7e4d1646e7e6c92dddd7d7d8b481bf0c6051f5288645e9010dc92d6b0a0e6e81
+    home: https://agentarea.ai
+    icon: https://raw.githubusercontent.com/agentarea/agentarea/main/agentarea-webapp/public/Icon.png
+    maintainers:
+    - name: AgentArea
+      url: https://github.com/agentarea
+    name: agentarea
+    sources:
+    - https://github.com/agentarea/agentarea
+    type: application
+    urls:
+    - https://agentarea.github.io/helm-charts/agentarea-0.0.38.tgz
+    version: 0.0.38
+  - annotations:
+      artifacthub.io/images: |
+        - name: agentarea/agentarea-frontend
+          image: agentarea/agentarea-frontend:0.3.0
+        - name: agentarea/agentarea-platform
+          image: agentarea/agentarea-platform:0.3.0
+        - name: agentarea/agentarea-mcp-base
+          image: agentarea/agentarea-mcp-base:0.3.0
+        - name: agentarea/agentarea-mcp-runner
+          image: agentarea/agentarea-mcp-runner:0.3.0
+        - name: amazon/aws-cli
+          image: amazon/aws-cli:2.42.2
+        - name: busybox
+          image: busybox:1.38.0
+        - name: valkey/valkey
+          image: docker.io/valkey/valkey:9.1.4
+        - name: openfga/openfga
+          image: openfga/openfga:v1.23.0
+        - name: oryd/kratos
+          image: oryd/kratos:v26.2.0
+        - name: postgres
+          image: postgres:16.16-alpine
+        - name: pause
+          image: registry.k8s.io/pause:3.10.2
+        - name: rustfs/rustfs
+          image: rustfs/rustfs:1.0.6
+        - name: temporalio/admin-tools
+          image: temporalio/admin-tools:1.32.2
+        - name: temporalio/server
+          image: temporalio/server:1.32.2
+      artifacthub.io/license: Apache-2.0
+    apiVersion: v2
+    appVersion: 0.3.0
+    created: "2026-12-08T19:58:31.333818452Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -87,7 +140,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.164316933Z"
+    created: "2026-12-08T19:58:31.32827472Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -140,7 +193,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.160083033Z"
+    created: "2026-12-08T19:58:31.321653653Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -193,7 +246,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.155997977Z"
+    created: "2026-12-08T19:58:31.314931431Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -246,7 +299,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.15239412Z"
+    created: "2026-12-08T19:58:31.309373743Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -305,7 +358,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T21:58:51.148197536Z"
+    created: "2026-12-08T19:58:31.303060092Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -364,7 +417,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T21:58:51.14413104Z"
+    created: "2026-12-08T19:58:31.296222966Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -423,7 +476,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T21:58:51.140425874Z"
+    created: "2026-12-08T19:58:31.290193552Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -482,7 +535,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-07T21:58:51.136722011Z"
+    created: "2026-12-08T19:58:31.284487384Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -541,7 +594,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-07T21:58:51.132461025Z"
+    created: "2026-12-08T19:58:31.277931327Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -563,7 +616,7 @@ entries:
     version: 0.0.28
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-07T21:58:51.128441168Z"
+    created: "2026-12-08T19:58:31.271832362Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -578,7 +631,7 @@ entries:
     version: 0.0.27
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-07T21:58:51.125375444Z"
+    created: "2026-12-08T19:58:31.267155862Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -593,7 +646,7 @@ entries:
     version: 0.0.26
   - apiVersion: v2
     appVersion: 0.0.16
-    created: "2026-12-07T21:58:51.121564649Z"
+    created: "2026-12-08T19:58:31.26120816Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -608,7 +661,7 @@ entries:
     version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.16
-    created: "2026-12-07T21:58:51.117713267Z"
+    created: "2026-12-08T19:58:31.255468457Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -623,7 +676,7 @@ entries:
     version: 0.0.24
   - apiVersion: v2
     appVersion: 0.0.16
-    created: "2026-12-07T21:58:51.114673022Z"
+    created: "2026-12-08T19:58:31.250451016Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -638,7 +691,7 @@ entries:
     version: 0.0.23
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.110935562Z"
+    created: "2026-12-08T19:58:31.2445223Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -653,7 +706,7 @@ entries:
     version: 0.0.22
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.107231327Z"
+    created: "2026-12-08T19:58:31.238441659Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -668,7 +721,7 @@ entries:
     version: 0.0.21
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.104166144Z"
+    created: "2026-12-08T19:58:31.233294885Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -683,7 +736,7 @@ entries:
     version: 0.0.20
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.100526673Z"
+    created: "2026-12-08T19:58:31.227815724Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -698,7 +751,7 @@ entries:
     version: 0.0.19
   - apiVersion: v2
     appVersion: 0.0.14
-    created: "2026-12-07T21:58:51.096996787Z"
+    created: "2026-12-08T19:58:31.221513824Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -713,7 +766,7 @@ entries:
     version: 0.0.18
   - apiVersion: v2
     appVersion: 0.0.14
-    created: "2026-12-07T21:58:51.094146288Z"
+    created: "2026-12-08T19:58:31.21620159Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -728,7 +781,7 @@ entries:
     version: 0.0.17
   - apiVersion: v2
     appVersion: 0.0.13
-    created: "2026-12-07T21:58:51.090553663Z"
+    created: "2026-12-08T19:58:31.211141425Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -743,7 +796,7 @@ entries:
     version: 0.0.16
   - apiVersion: v2
     appVersion: 0.0.13
-    created: "2026-12-07T21:58:51.087167579Z"
+    created: "2026-12-08T19:58:31.205496365Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -758,7 +811,7 @@ entries:
     version: 0.0.15
   - apiVersion: v2
     appVersion: 0.0.12
-    created: "2026-12-07T21:58:51.084635011Z"
+    created: "2026-12-08T19:58:31.200515111Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -773,7 +826,7 @@ entries:
     version: 0.0.14
   - apiVersion: v2
     appVersion: 0.0.12
-    created: "2026-12-07T21:58:51.081381037Z"
+    created: "2026-12-08T19:58:31.195049434Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -788,7 +841,7 @@ entries:
     version: 0.0.13
   - apiVersion: v2
     appVersion: 0.0.11
-    created: "2026-12-07T21:58:51.079051526Z"
+    created: "2026-12-08T19:58:31.188856833Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -803,7 +856,7 @@ entries:
     version: 0.0.12
   - apiVersion: v2
     appVersion: 0.0.11
-    created: "2026-12-07T21:58:51.075616354Z"
+    created: "2026-12-08T19:58:31.184925144Z"
     dependencies:
     - condition: redis.enabled
       name: valkey
@@ -834,7 +887,58 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-07T21:58:51.183664708Z"
+    created: "2026-12-08T19:58:31.368014119Z"
+    dependencies:
+    - alias: opensandbox-base
+      condition: opensandbox-controller.enabled
+      name: base
+      repository: ""
+      version: 1.2.0
+    - condition: opensandbox-controller.enabled
+      name: opensandbox-controller
+      repository: ""
+      version: 1.2.0
+    description: 'AgentArea data plane for an execution cluster: the platform''s data-plane
+      API for MCP servers, optionally an OpenSandbox server for agent sandboxes, and
+      the namespaces, admission and network policy the untrusted workloads of both
+      are confined to.'
+    digest: 2d408c6af2238017284693bf227d1ebf714d1e6b0a2feac69c4634dca3faf5f5
+    home: https://github.com/agentarea/agentarea
+    icon: https://raw.githubusercontent.com/agentarea/agentarea/main/agentarea-webapp/public/Icon.png
+    keywords:
+    - mcp
+    - gvisor
+    - sandbox
+    - opensandbox
+    kubeVersion: '>=1.30.0-0'
+    maintainers:
+    - name: AgentArea
+      url: https://github.com/agentarea
+    name: agentarea-dataplane
+    sources:
+    - https://github.com/agentarea/agentarea/tree/main/agentarea-platform
+    type: application
+    urls:
+    - https://agentarea.github.io/helm-charts/agentarea-dataplane-0.2.18.tgz
+    version: 0.2.18
+  - annotations:
+      artifacthub.io/images: |
+        - name: agentarea/agentarea-mcp-base
+          image: agentarea/agentarea-mcp-base:0.3.0
+        - name: agentarea/agentarea-platform
+          image: agentarea/agentarea-platform:0.3.0
+        - name: opensandbox/controller
+          image: opensandbox/controller:release-1.2.0@sha256:7701db7eacda4c3533a961e0451f6ce067535d8ce46f15765a04dcf0ffa6e2c6
+        - name: opensandbox/execd
+          image: opensandbox/execd:release-1.2.0@sha256:c75836c46ef4302afccec182d5d7339eb2f905f51e3d73b7aa17bb76c832526c
+        - name: opensandbox/server
+          image: opensandbox/server:release-1.2.0@sha256:25bebdcf1cf7724eb923faecbdbbf82d4038c6ab35c736151574726d14006f30
+        - name: pause
+          image: registry.k8s.io/pause:3.10.2
+      artifacthub.io/license: Apache-2.0
+    apiVersion: v2
+    appVersion: 0.3.0
+    created: "2026-12-08T19:58:31.365646042Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -885,7 +989,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.182105702Z"
+    created: "2026-12-08T19:58:31.363177357Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -936,7 +1040,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.180534427Z"
+    created: "2026-12-08T19:58:31.359676011Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -987,7 +1091,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.178353265Z"
+    created: "2026-12-08T19:58:31.357245167Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1038,7 +1142,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-07T21:58:51.17653723Z"
+    created: "2026-12-08T19:58:31.354803783Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1089,7 +1193,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T21:58:51.175033527Z"
+    created: "2026-12-08T19:58:31.351082427Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1140,7 +1244,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T21:58:51.172660415Z"
+    created: "2026-12-08T19:58:31.34822967Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1191,7 +1295,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-07T21:58:51.171153157Z"
+    created: "2026-12-08T19:58:31.345750294Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1242,7 +1346,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-07T21:58:51.193932489Z"
+    created: "2026-12-08T19:58:31.384807572Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1293,7 +1397,7 @@ entries:
       artifacthub.io/license: Apache-2.0
     apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-07T21:58:51.19245152Z"
+    created: "2026-12-08T19:58:31.382399901Z"
     dependencies:
     - alias: opensandbox-base
       condition: opensandbox-controller.enabled
@@ -1329,7 +1433,7 @@ entries:
     version: 0.2.8
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.190945624Z"
+    created: "2026-12-08T19:58:31.379994515Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1356,7 +1460,7 @@ entries:
     version: 0.2.7
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.189356472Z"
+    created: "2026-12-08T19:58:31.377109083Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1383,7 +1487,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.188398764Z"
+    created: "2026-12-08T19:58:31.375564166Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1410,7 +1514,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.187428518Z"
+    created: "2026-12-08T19:58:31.373991907Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1437,7 +1541,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.1864375Z"
+    created: "2026-12-08T19:58:31.372376928Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1464,7 +1568,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.185417969Z"
+    created: "2026-12-08T19:58:31.370238196Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1491,7 +1595,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-07T21:58:51.169278803Z"
+    created: "2026-12-08T19:58:31.341796635Z"
     dependencies:
     - condition: opensandbox-controller.enabled
       name: opensandbox-controller
@@ -1516,4 +1620,4 @@ entries:
     urls:
     - https://agentarea.github.io/helm-charts/agentarea-dataplane-0.2.1.tgz
     version: 0.2.1
-generated: "2026-12-07T21:58:51.072806907Z"
+generated: "2026-12-08T19:58:31.180300983Z"
